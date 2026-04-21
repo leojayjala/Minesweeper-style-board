@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Minesweeper Board",
+    "slug": "minesweeper-board",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"]
+  }
+}
+
